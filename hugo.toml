@@ -1,0 +1,8 @@
+baseURL="https://sensor-tech-review.pages.dev/"
+title="Sensor Tech Review — Renewable Energy Tech"
+languageCode="en-us"
+[params]
+description="Solar, storage, inverters and home energy systems — independent guides, comparisons and tools."
+accent="#ff6b35"
+[markup.goldmark.renderer]
+unsafe=true
